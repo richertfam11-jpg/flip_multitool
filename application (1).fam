@@ -1,0 +1,16 @@
+App(
+    appid="multitool",
+    name="MultiTool",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="multitool_app",
+    cdefines=["APP_MULTITOOL"],
+    requires=["gui"],
+    stack_size=2 * 1024,
+    fap_category="Tools",
+    fap_version="1.0",
+    fap_icon="multitool.png",
+    fap_description="All-in-one utility: IR, NFC, BLE scan, Sub-GHz monitor",
+    fap_author="You",
+    fap_weburl="",
+    fap_icon_assets="images",
+)
